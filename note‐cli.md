@@ -1,5 +1,5 @@
 A CLI Tool for safing notes.
 Notes are stored with a SHA-1 hash based on their content, similar to git blobs
 
-* [commands](url)
+* [commands](https://github.com/FelixBurlet/note-cli-Abschluss/wiki/Commands)
 * installation
